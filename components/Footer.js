@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Logo from './Logo'
 
 export default function Footer() {
   return (
@@ -6,10 +7,8 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
           {/* Brand */}
-          <div className="text-center md:text-left">
-            <h3 className="text-lg font-semibold font-heading text-primary mb-1">
-              Auchi Marketplace
-            </h3>
+          <div className="flex flex-col items-center md:items-start text-center md:text-left">
+            <Logo markClassName="h-9 w-9" wordmarkClassName="text-lg" className="mb-2" />
             <p className="text-muted text-sm">
               Buy and sell around Auchi Poly.
             </p>

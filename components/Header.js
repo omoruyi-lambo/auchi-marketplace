@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { Menu, X } from 'lucide-react'
 import { useAuth } from './AuthProvider'
+import Logo from './Logo'
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -32,10 +33,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex-shrink-0">
-            <h1 className="text-xl sm:text-2xl font-semibold font-heading text-primary">
-              Auchi Marketplace
-            </h1>
+          <Link href="/" className="flex-shrink-0" aria-label="Auchi Marketplace home">
+            <Logo />
           </Link>
 
           {/* Desktop Navigation */}
